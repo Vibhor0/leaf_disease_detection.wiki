@@ -1,0 +1,1 @@
+This is sidebar for web app.
